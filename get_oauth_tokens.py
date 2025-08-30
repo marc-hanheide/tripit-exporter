@@ -1,1 +1,1 @@
-/Users/mhanheide/workspace/tripit-exporter/scripts/fixed_oauth.py
+./scripts/generate_oauth_tokens.py
